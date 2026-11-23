@@ -97,7 +97,7 @@
                 "open_issues": 0,
                 "owner": "Esri",
                 "repo": "cityengine-sdk",
-                "stars": 231,
+                "stars": 239,
                 "topics": [
                   "3d",
                   "alembic",
@@ -558,10 +558,10 @@
                 "language": "C++",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-22T12:45:16Z",
-                "open_issues": 606,
+                "open_issues": 610,
                 "owner": "OSGeo",
                 "repo": "gdal",
-                "stars": 6172,
+                "stars": 6173,
                 "topics": [
                   "geospatial-data",
                   "raster",
@@ -800,11 +800,11 @@
                 "id": 8297971,
                 "language": "JavaScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-21T18:34:56Z",
+                "last_commit": "2026-11-23T21:39:12Z",
                 "open_issues": 124,
                 "owner": "mbloch",
                 "repo": "mapshaper",
-                "stars": 4210,
+                "stars": 4211,
                 "topics": [
                   "csv",
                   "geojson",
@@ -1160,11 +1160,11 @@
             "id": 8297971,
             "language": "JavaScript",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-21T18:34:56Z",
+            "last_commit": "2026-11-23T21:39:12Z",
             "open_issues": 124,
             "owner": "mbloch",
             "repo": "mapshaper",
-            "stars": 4210,
+            "stars": 4211,
             "topics": [
               "csv",
               "geojson",
@@ -1192,7 +1192,7 @@
             "open_issues": 29,
             "owner": "mapbox",
             "repo": "geojson.io",
-            "stars": 2281,
+            "stars": 2282,
             "topics": [
               "geojson"
             ]
@@ -1248,7 +1248,7 @@
             "open_issues": 303,
             "owner": "Turfjs",
             "repo": "turf",
-            "stars": 10551,
+            "stars": 10553,
             "topics": [
               "algorithm",
               "computational-geometry",
@@ -1444,11 +1444,11 @@
             "id": 26898879,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-11-22T17:14:18Z",
+            "last_commit": "2026-11-23T21:31:06Z",
             "open_issues": 171,
             "owner": "awesomedata",
             "repo": "awesome-public-datasets",
-            "stars": 80243,
+            "stars": 80260,
             "topics": [
               "aaron-swartz",
               "awesome-public-datasets",
@@ -1474,7 +1474,7 @@
             "open_issues": 17,
             "owner": "mrgloom",
             "repo": "awesome-semantic-segmentation",
-            "stars": 10851,
+            "stars": 10852,
             "topics": [
               "benchmark",
               "deeplearning",
@@ -1500,7 +1500,7 @@
             "open_issues": 147,
             "owner": "sshuair",
             "repo": "awesome-gis",
-            "stars": 5637,
+            "stars": 5641,
             "topics": [
               "awesome",
               "geo",
@@ -1527,10 +1527,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-11-18T20:03:15Z",
-            "open_issues": 10,
+            "open_issues": 16,
             "owner": "sacridini",
             "repo": "Awesome-Geospatial",
-            "stars": 5385,
+            "stars": 5391,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1567,7 +1567,7 @@
             "open_issues": 0,
             "owner": "chrieke",
             "repo": "awesome-satellite-imagery-datasets",
-            "stars": 3923,
+            "stars": 3924,
             "topics": [
               "computer-vision",
               "deep-learning",
@@ -1627,7 +1627,7 @@
             "open_issues": 0,
             "owner": "mapbox",
             "repo": "awesome-vector-tiles",
-            "stars": 2636,
+            "stars": 2637,
             "topics": []
           },
           "first_seen": "2026-08-28T21:11:55.154Z"
@@ -1648,7 +1648,7 @@
             "open_issues": 1,
             "owner": "tmcw",
             "repo": "awesome-geojson",
-            "stars": 2557,
+            "stars": 2558,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1701,7 +1701,7 @@
             "open_issues": 15,
             "owner": "softwareunderground",
             "repo": "awesome-open-geoscience",
-            "stars": 1887,
+            "stars": 1888,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1740,10 +1740,10 @@
             "language": "HTML",
             "license": "CC0-1.0",
             "last_commit": "2026-05-13T19:36:13Z",
-            "open_issues": 15,
+            "open_issues": 14,
             "owner": "acgeospatial",
             "repo": "awesome-earthobservation-code",
-            "stars": 1391,
+            "stars": 1392,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1802,7 +1802,7 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-04-14T09:15:02Z",
-            "open_issues": 11,
+            "open_issues": 9,
             "owner": "Esri",
             "repo": "awesome-arcgis-developers",
             "stars": 338,
@@ -1836,7 +1836,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-22T17:54:32.148Z",
+    "last_updated": "2026-11-23T22:06:03.859Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of resources to help you with ArcGIS development, APIs, SDKs, tools, and location services",
@@ -1845,7 +1845,7 @@
       "language": null,
       "license": "CC0-1.0",
       "last_commit": "2026-04-14T09:15:02Z",
-      "open_issues": 11,
+      "open_issues": 9,
       "owner": "Esri",
       "repo": "awesome-arcgis-developers",
       "stars": 338,
