@@ -65,7 +65,7 @@ ArcGIS products give you access to APIs, location services, and tools to develop
   * [ArcGIS integrations with Leaflet](https://developers.arcgis.com/esri-leaflet/) - Learn how to connect Leaflet apps with ArcGIS services using the Esri-maintained Esri Leaflet plugin and ArcGIS REST JS, including tutorials, API references, and sample code.
 
 * SDKs for Extending ArcGIS Products:
-  * [ArcGIS CityEngine SDKs (C++)](https://github.com/esri/cityengine-sdk) ⭐ 239 | 🐛 0 | 📅 2026-11-11 - C++ APIs, documentation, and examples for the Procedural Runtime (PRT).
+  * [ArcGIS CityEngine SDKs (C++)](https://github.com/esri/cityengine-sdk) ⭐ 240 | 🐛 0 | 📅 2026-11-11 - C++ APIs, documentation, and examples for the Procedural Runtime (PRT).
   * [ArcGIS CityEngine SDKs (Python)](https://github.com/Esri/pyprt) ⭐ 73 | 🐛 0 | 🌐 C++ | 📅 2026-02-07 - Python bindings for the *Procedural Runtime* (PRT) of CityEngine.
   * [ArcGIS Earth Automation API](https://doc.arcgis.com/en/arcgis-earth/automation-api/get-started.htm) - Guide, API reference, and samples to communicate with ArcGIS Earth.
   * [ArcGIS Enterprise SDK](https://developers.arcgis.com/enterprise-sdk/) - Guides, API reference, and sample code to extend ArcGIS Enterprise.
@@ -104,7 +104,7 @@ ArcGIS products give you access to APIs, location services, and tools to develop
 
 * [Esri/developer-support](https://github.com/Esri/developer-support) ⭐ 288 | 🐛 7 | 🌐 C# | 📅 2026-07-31 - Community samples to help be successful with all ArcGIS developer products (Python, .NET, JavaScript, Android…).
 * [esrinederland/CoolScripts](https://github.com/esrinederland/CoolScripts) ⭐ 25 | 🐛 0 | 🌐 Python | 📅 2023-10-17 - Esri Netherlands scripts and snippets for reuse.
-* [EsriJapan/arcgis-dev-resources](https://github.com/EsriJapan/arcgis-dev-resources) ⭐ 10 | 🐛 0 | 🌐 HTML | 📅 2026-11-16 - ArcGIS Developers 開発リソース集 (by Esri Japan).
+* [EsriJapan/arcgis-dev-resources](https://github.com/EsriJapan/arcgis-dev-resources) ⭐ 10 | 🐛 0 | 🌐 HTML | 📅 2026-11-25 - ArcGIS Developers 開発リソース集 (by Esri Japan).
 * [ArcGIS Code Sharing](http://codesharing.arcgis.com/) - Search, browse, and use code, scripts, models, add-ins, widgets, and more.
 * [Esri Germany Github organization](https://github.com/EsriDE): code samples, tools and more by Esri Deutschland.
 * .NET:
@@ -115,7 +115,7 @@ ArcGIS products give you access to APIs, location services, and tools to develop
 * Android:
   * [ArcGIS Maps SDK for Kotlin samples](https://developers.arcgis.com/kotlin/sample-code/) - Esri's official ArcGIS Maps SDK for Kotlin product team samples for Kotlin.
 * Arcade:
-  * [ArcGIS Arcade Expression Templates](https://github.com/Esri/arcade-expressions) ⭐ 369 | 🐛 17 | 🌐 JavaScript | 📅 2026-04-08 - Collection of reusable Arcade expressions across all supported profiles.
+  * [ArcGIS Arcade Expression Templates](https://github.com/Esri/arcade-expressions) ⭐ 370 | 🐛 17 | 🌐 JavaScript | 📅 2026-04-08 - Collection of reusable Arcade expressions across all supported profiles.
 * iOS:
   * [ArcGIS Maps SDK for iOS sample code](https://developers.arcgis.com/ios/swift/sample-code/) - Esri's official ArcGIS Maps SDK for iOS product team samples.
 * JavaScript:
@@ -138,11 +138,11 @@ ArcGIS products give you access to APIs, location services, and tools to develop
 ## Data conversion tools
 
 * Core geospatial processing libraries:
-  * [gdal](https://github.com/OSGeo/gdal) ⭐ 6,174 | 🐛 612 | 🌐 C++ | 📅 2026-11-22 - Translator library for raster and vector geospatial data formats.
+  * [gdal](https://github.com/OSGeo/gdal) ⭐ 6,177 | 🐛 616 | 🌐 C++ | 📅 2026-11-25 - Translator library for raster and vector geospatial data formats.
   * [loam](https://github.com/azavea/loam) ⭐ 226 | 🐛 18 | 🌐 JavaScript | 📅 2023-11-09 - JavaScript wrapper for GDAL in the browser.
   * [ArcPy](https://pro.arcgis.com/en/pro-app/arcpy/main/arcgis-pro-arcpy-reference.htm) - Python interface to the ArcGIS geoprocessing framework for automating spatial analysis, data management, and mapping.
 * Format conversion:
-  * [terraformer](https://github.com/terraformer-js/terraformer) ⭐ 241 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-29 - Convert ArcGIS JSON to and from GeoJSON, convert WKT geometries to and from GeoJSON geometries, and other formats.
+  * [terraformer](https://github.com/terraformer-js/terraformer) ⭐ 242 | 🐛 0 | 🌐 JavaScript | 📅 2026-10-29 - Convert ArcGIS JSON to and from GeoJSON, convert WKT geometries to and from GeoJSON geometries, and other formats.
   * [tokml](https://github.com/mapbox/tokml) ⭐ 195 | 🐛 11 | 🌐 JavaScript | 📅 2026-06-29 - Convert GeoJSON to KML.
   * [geojsonio](https://github.com/ropensci/geojsonio) ⭐ 154 | 🐛 10 | 🌐 R | 📅 2023-10-25 - Convert many data formats to and from GeoJSON and TopoJSON.
   * [geojson2svg](https://github.com/w8r/geojson2svg) ⭐ 65 | 🐛 10 | 🌐 JavaScript | 📅 2023-02-03 - Render GeoJSON into SVG using an inline or external stylesheet.
@@ -251,9 +251,9 @@ ArcGIS products give you access to APIs, location services, and tools to develop
 
 <!--lint disable double-link-->
 
-* [Turf.js](https://github.com/Turfjs/turf) ⭐ 10,555 | 🐛 303 | 🌐 TypeScript | 📅 2026-11-17 - Geospatial analysis for browsers and Node.js.
+* [Turf.js](https://github.com/Turfjs/turf) ⭐ 10,555 | 🐛 304 | 🌐 TypeScript | 📅 2026-11-25 - Geospatial analysis for browsers and Node.js.
 * [Esri/gis-tools-for-hadoop](https://github.com/Esri/gis-tools-for-hadoop) ⭐ 524 | 🐛 21 | 📅 2022-04-07 - Collection of GIS tools for spatial analysis of big data.
-* [Esri/spatial-framework-for-hadoop](https://github.com/Esri/spatial-framework-for-hadoop) ⭐ 376 | 🐛 26 | 🌐 Java | 📅 2026-11-13 - Allows developers and data scientists to use the Hadoop data processing system for spatial data analysis.
+* [Esri/spatial-framework-for-hadoop](https://github.com/Esri/spatial-framework-for-hadoop) ⭐ 377 | 🐛 26 | 🌐 Java | 📅 2026-11-13 - Allows developers and data scientists to use the Hadoop data processing system for spatial data analysis.
 * [ArcGIS Analysis services](https://developers.arcgis.com/rest/analysis-services/) - Spatial, raster, elevation, hydrology, and utility network analysis.
 * [Client-side Geometry Engine](https://esri-es.github.io/arcgis-search/?search=geometry+engine\&utm_source=chrome-extension#gsc.tab=0\&gsc.q=geometry%20engine%20site:developers.arcgis.com\&gsc.sort=) - Allows you to test spatial relationships, calculate new geometries, and measure lengths, areas, distances, etc.
   * [ArcGIS API for JavaScript `geometryEngine`](https://developers.arcgis.com/javascript/latest/api-reference/esri-geometry-geometryEngine.html) - Works for browsers and Node.js.
@@ -265,9 +265,9 @@ ArcGIS products give you access to APIs, location services, and tools to develop
 
 ## Specifications
 
-* [Indexed 3D Scene Layers](https://github.com/Esri/i3s-spec) ⭐ 340 | 🐛 24 | 📅 2025-01-31 - Service and package standard of containers for arbitrarily large amounts of geographic data.
+* [Indexed 3D Scene Layers](https://github.com/Esri/i3s-spec) ⭐ 341 | 🐛 24 | 📅 2025-01-31 - Service and package standard of containers for arbitrarily large amounts of geographic data.
 * [GeoServices spec](https://github.com/koopjs/FeatureServer) ⭐ 102 | 🐛 27 | 🌐 JavaScript | 📅 2023-07-13 - Open Web Foundation REST-based API that provides complete access to structured geospatial data used by Esri.
-* [Cartographic Information Model spec](https://github.com/Esri/cim-spec) ⭐ 96 | 🐛 3 | 📅 2026-11-18 - Map content specification used to persist and transfer cartographic descriptions of GIS datasets represented in JSON.
+* [Cartographic Information Model spec](https://github.com/Esri/cim-spec) ⭐ 97 | 🐛 3 | 📅 2026-11-18 - Map content specification used to persist and transfer cartographic descriptions of GIS datasets represented in JSON.
 * [Tile Package Specification](https://github.com/Esri/tile-package-spec) ⭐ 21 | 🐛 5 | 📅 2019-08-30 - Compressed file containing a set of tiles and a tiling scheme, which can be used as a basemap in ArcGIS applications.
 * [Common data types](https://developers.arcgis.com/documentation/common-data-types/geometry-objects.htm) - JSON formats of the geometry and spatial reference objects as returned by ArcGIS REST API: Point, Multipoint, Polyline, Polygon and Envelope.
 * [Shapefile Format](https://www.esri.com/content/dam/esrisites/sitecore-archive/Files/Pdfs/library/whitepapers/pdfs/shapefile.pdf) - Spec for the geospatial vector data format for GIS software.
@@ -281,16 +281,16 @@ ArcGIS products give you access to APIs, location services, and tools to develop
 
 **Related awesome lists**
 
-* [awesome-public-datasets](https://github.com/awesomedata/awesome-public-datasets) ⭐ 80,381 | 🐛 171 | 📅 2026-11-24 - A topic-centric list of high-quality open datasets.
+* [awesome-public-datasets](https://github.com/awesomedata/awesome-public-datasets) ⭐ 80,416 | 🐛 171 | 📅 2026-11-25 - A topic-centric list of high-quality open datasets.
 * [awesome-semantic-segmentation](https://github.com/mrgloom/awesome-semantic-segmentation) ⭐ 10,854 | 🐛 17 | 📅 2021-05-08 - Networks by architecture (semantic segmentation, instance aware segmentation, etc.), RNN, GANS, datasets, and more.
-* [awesome-gis](https://github.com/sshuair/awesome-gis) ⭐ 5,641 | 🐛 149 | 📅 2026-07-21 - GIS, remote sensing, 3D apps, Web Map Servers, Geospatial libraries, Open Standards, data, etc.
-* [awesome-geospatial](https://github.com/sacridini/Awesome-Geospatial) ⭐ 5,392 | 🐛 18 | 📅 2026-11-18 - Databases, radar, lidar, web map development, etc.
+* [awesome-gis](https://github.com/sshuair/awesome-gis) ⭐ 5,641 | 🐛 155 | 📅 2026-07-21 - GIS, remote sensing, 3D apps, Web Map Servers, Geospatial libraries, Open Standards, data, etc.
+* [awesome-geospatial](https://github.com/sacridini/Awesome-Geospatial) ⭐ 5,395 | 🐛 21 | 📅 2026-11-18 - Databases, radar, lidar, web map development, etc.
 * [awesome-satellite-imagery-datasets](https://github.com/chrieke/awesome-satellite-imagery-datasets) ⚠️ Archived - List of satellite image training datasets with annotations for computer vision and deep learning.
 * [awesome-json-datasets](https://github.com/jdorfman/awesome-json-datasets) ⚠️ Archived - JSON datasets that don't require authentication about: climate, crime, government, NASA, travel, etc.
-* [awesome-vector-tiles](https://github.com/mapbox/awesome-vector-tiles) ⭐ 2,637 | 🐛 0 | 📅 2026-11-14 - Implementations of the Mapbox Vector Tile specification: parsers & generators, clients, apps, and command line tools, CLI utilities, servers, etc.
+* [awesome-vector-tiles](https://github.com/mapbox/awesome-vector-tiles) ⭐ 2,638 | 🐛 0 | 📅 2026-11-14 - Implementations of the Mapbox Vector Tile specification: parsers & generators, clients, apps, and command line tools, CLI utilities, servers, etc.
 * [awesome-geojson](https://github.com/tmcw/awesome-geojson) ⭐ 2,558 | 🐛 1 | 📅 2026-11-12 - GeoJSON utilities: operations,editors & viewers, validation, services, conversion, etc.
-* [awesome-remote-sensing-change-detection](https://github.com/wenhwu/awesome-remote-sensing-change-detection) ⭐ 2,381 | 🐛 2 | 📅 2026-09-09 - List of datasets, codes, and contests related to remote sensing change detection.
-* [awesome-open-geoscience](https://github.com/softwareunderground/awesome-open-geoscience) ⭐ 1,888 | 🐛 15 | 📅 2026-11-18 - Curated from repositories that make our lives as geoscientists, hackers, and data wranglers easier or just more awesome.
+* [awesome-remote-sensing-change-detection](https://github.com/wenhwu/awesome-remote-sensing-change-detection) ⭐ 2,382 | 🐛 2 | 📅 2026-09-09 - List of datasets, codes, and contests related to remote sensing change detection.
+* [awesome-open-geoscience](https://github.com/softwareunderground/awesome-open-geoscience) ⭐ 1,890 | 🐛 16 | 📅 2026-11-18 - Curated from repositories that make our lives as geoscientists, hackers, and data wranglers easier or just more awesome.
 * [awesome-earthobservation-code](https://github.com/acgeospatial/awesome-earthobservation-code) ⭐ 1,392 | 🐛 14 | 🌐 HTML | 📅 2026-05-13 - Tools, tutorials, code, helpful projects, and links about Earth Observation and Geospatial stuff.
 * [awesome-arcgis](https://github.com/esri-es/awesome-arcgis/) ⭐ 32 | 🐛 0 | 🌐 HTML | 📅 2021-01-05 - Awesome list with a wiki flavor with resources about Esri and ArcGIS, organized by: products, industries, file formats, content providers, etc.
 
@@ -300,18 +300,18 @@ ArcGIS products give you access to APIs, location services, and tools to develop
 
 Any open issues are fair game. Even just telling us what you want to see would be extremely helpful!
 
-You can [file an issue](https://github.com/ArcGIS/awesome-arcgis-developer/issues/new) ⭐ 339 | 🐛 9 | 📅 2026-04-14 to request or suggest a specific resource.
+You can [file an issue](https://github.com/ArcGIS/awesome-arcgis-developer/issues/new) ⭐ 340 | 🐛 9 | 📅 2026-04-14 to request or suggest a specific resource.
 
 <!--lint disable no-emphasis-as-heading-->
 
 **Contributing**
 
-Esri welcomes contributions from anyone and everyone. You can [issue a pull request](https://github.com/ArcGIS/awesome-arcgis-developer/pulls) ⭐ 339 | 🐛 9 | 📅 2026-04-14 to propose an update, but before doing it, please:
+Esri welcomes contributions from anyone and everyone. You can [issue a pull request](https://github.com/ArcGIS/awesome-arcgis-developer/pulls) ⭐ 340 | 🐛 9 | 📅 2026-04-14 to propose an update, but before doing it, please:
 
-* Take a look at [previously logged issues](https://github.com/ArcGIS/awesome-arcgis-developer/issues) ⭐ 339 | 🐛 9 | 📅 2026-04-14.
+* Take a look at [previously logged issues](https://github.com/ArcGIS/awesome-arcgis-developer/issues) ⭐ 340 | 🐛 9 | 📅 2026-04-14.
 * Check the [contributing guidelines for this repo](./CONTRIBUTING.md).
 
-For more information, please see Esri's [guidelines for contributing](https://github.com/esri/contributing) ⭐ 17 | 🐛 1 | 📅 2026-05-20.
+For more information, please see Esri's [guidelines for contributing](https://github.com/esri/contributing) ⭐ 18 | 🐛 1 | 📅 2026-05-20.
 
 <!--lint disable no-emphasis-as-heading-->
 
@@ -321,4 +321,4 @@ Copyright 2025 Esri
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-24._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-25._

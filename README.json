@@ -97,7 +97,7 @@
                 "open_issues": 0,
                 "owner": "Esri",
                 "repo": "cityengine-sdk",
-                "stars": 239,
+                "stars": 240,
                 "topics": [
                   "3d",
                   "alembic",
@@ -308,7 +308,7 @@
             "id": 44304560,
             "language": "HTML",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-16T06:52:03Z",
+            "last_commit": "2026-11-25T07:50:08Z",
             "open_issues": 0,
             "owner": "EsriJapan",
             "repo": "arcgis-dev-resources",
@@ -338,7 +338,7 @@
                 "open_issues": 17,
                 "owner": "Esri",
                 "repo": "arcade-expressions",
-                "stars": 369,
+                "stars": 370,
                 "topics": [
                   "arcade",
                   "arcgis",
@@ -557,11 +557,11 @@
                 "id": 6148317,
                 "language": "C++",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-22T12:45:16Z",
-                "open_issues": 612,
+                "last_commit": "2026-11-25T13:01:25Z",
+                "open_issues": 616,
                 "owner": "OSGeo",
                 "repo": "gdal",
-                "stars": 6174,
+                "stars": 6177,
                 "topics": [
                   "geospatial-data",
                   "raster",
@@ -623,7 +623,7 @@
                 "open_issues": 0,
                 "owner": "terraformer-js",
                 "repo": "terraformer",
-                "stars": 241,
+                "stars": 242,
                 "topics": [
                   "arcgis",
                   "data-management",
@@ -1244,8 +1244,8 @@
             "id": 13301038,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-17T15:33:06Z",
-            "open_issues": 303,
+            "last_commit": "2026-11-25T10:23:55Z",
+            "open_issues": 304,
             "owner": "Turfjs",
             "repo": "turf",
             "stars": 10555,
@@ -1303,7 +1303,7 @@
             "open_issues": 26,
             "owner": "Esri",
             "repo": "spatial-framework-for-hadoop",
-            "stars": 376,
+            "stars": 377,
             "topics": [
               "data-management",
               "spatial-analysis"
@@ -1333,7 +1333,7 @@
             "open_issues": 24,
             "owner": "Esri",
             "repo": "i3s-spec",
-            "stars": 340,
+            "stars": 341,
             "topics": [
               "3d",
               "specification",
@@ -1387,7 +1387,7 @@
             "open_issues": 3,
             "owner": "Esri",
             "repo": "cim-spec",
-            "stars": 96,
+            "stars": 97,
             "topics": [
               "cartography",
               "desktop",
@@ -1444,11 +1444,11 @@
             "id": 26898879,
             "language": null,
             "license": "MIT",
-            "last_commit": "2026-11-24T20:13:56Z",
+            "last_commit": "2026-11-25T19:23:53Z",
             "open_issues": 171,
             "owner": "awesomedata",
             "repo": "awesome-public-datasets",
-            "stars": 80381,
+            "stars": 80416,
             "topics": [
               "aaron-swartz",
               "awesome-public-datasets",
@@ -1497,7 +1497,7 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-07-21T09:10:54Z",
-            "open_issues": 149,
+            "open_issues": 155,
             "owner": "sshuair",
             "repo": "awesome-gis",
             "stars": 5641,
@@ -1527,10 +1527,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-11-18T20:03:15Z",
-            "open_issues": 18,
+            "open_issues": 21,
             "owner": "sacridini",
             "repo": "Awesome-Geospatial",
-            "stars": 5392,
+            "stars": 5395,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1627,7 +1627,7 @@
             "open_issues": 0,
             "owner": "mapbox",
             "repo": "awesome-vector-tiles",
-            "stars": 2637,
+            "stars": 2638,
             "topics": []
           },
           "first_seen": "2026-08-28T21:11:55.154Z"
@@ -1674,7 +1674,7 @@
             "open_issues": 2,
             "owner": "wenhwu",
             "repo": "awesome-remote-sensing-change-detection",
-            "stars": 2381,
+            "stars": 2382,
             "topics": [
               "awesome",
               "change-detection",
@@ -1698,10 +1698,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-11-18T06:19:27Z",
-            "open_issues": 15,
+            "open_issues": 16,
             "owner": "softwareunderground",
             "repo": "awesome-open-geoscience",
-            "stars": 1888,
+            "stars": 1890,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1805,7 +1805,7 @@
             "open_issues": 9,
             "owner": "Esri",
             "repo": "awesome-arcgis-developers",
-            "stars": 339,
+            "stars": 340,
             "topics": [
               "arcgis",
               "arcgis-apis",
@@ -1836,7 +1836,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-24T20:42:41.328Z",
+    "last_updated": "2026-11-25T19:59:07.047Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of resources to help you with ArcGIS development, APIs, SDKs, tools, and location services",
@@ -1848,7 +1848,7 @@
       "open_issues": 9,
       "owner": "Esri",
       "repo": "awesome-arcgis-developers",
-      "stars": 339,
+      "stars": 340,
       "topics": [
         "arcgis",
         "arcgis-apis",
